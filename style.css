@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #333;
+}
+header {
+    background: #0a84ff;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+.hero {
+    padding: 40px 20px;
+    background: white;
+    text-align: center;
+}
+.hero .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #0a84ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.sobre, .servicos, .contato {
+    padding: 40px 20px;
+    background: white;
+    margin: 20px 0;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ddd;
+}
